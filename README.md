@@ -1,3 +1,5 @@
+<img width="900" height="304" alt="Обложка на форум_GitHub_900_304 2520" src="https://github.com/user-attachments/assets/780bdc73-0538-4fac-a0a7-8b07de8237d0" />
+
 # Portfolio Tracker - Releases
 
 Этот репозиторий создан для публикации официальных сборок приложения **Portfolio Tracker** для Windows.

@@ -1,4 +1,4 @@
-<img width="3098" height="1052" alt="Обложка на форум_GitHub_900_304 2520" src="https://github.com/user-attachments/assets/3edecb98-35fc-409c-9473-c6f8225f5e36" />
+<img width="3098" height="1051" alt="Обложка на форум_GitHub_900_304 2520" src="https://github.com/user-attachments/assets/482d8912-deb6-43d0-b059-044199da9562" />
 
 
 # Portfolio Tracker - Releases
